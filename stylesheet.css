@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css?family=Merriweather&display=swap');
+@import url('https://fonts.googleapis.com/css?family=Poppins&display=swap');
+@import url('https://fonts.googleapis.com/css?family=Inter&display=swap');
+@import url('https://fonts.googleapis.com/css?family=Lato&display=swap');
+table, 
+table td {
+	border: 1px solid #cccccc
+}
+td {
+	height:80px;
+	width:320px;
+	text-align:center;
+	vertical-align:middle;
+	font-size:36px;
+	font-family: 'Lato', sans-serif;
+}
+
+body {
+	font-family: 'Poppins', sans-serif;
+	background-color: #e2e8f0;
+	color: #343434;
+}
+h1 {
+	
+}
+CBC3E3
+.secondary-color {
+color:#44403c; 	
+}
+
+.accent-color {
+color:#71797E;	
+}
+
+.name {
+	position: fixed;
+	top: 7.5%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	font-size: 80px;
+	font-family: 'Inter', sans-serif;
+}
+
+p {
+	
+}
+
+.project_links {
+	display: block;
+	margin-bottom:30px;
+}
+
+.project{
+	display: block;
+	margin-bottom: 30px;
+}
+
+.project a:last-of-type {
+	margin-bottom:0;
+}
