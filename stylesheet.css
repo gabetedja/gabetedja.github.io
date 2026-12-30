@@ -1,60 +1,298 @@
-@import url('https://fonts.googleapis.com/css?family=Merriweather&display=swap');
-@import url('https://fonts.googleapis.com/css?family=Poppins&display=swap');
-@import url('https://fonts.googleapis.com/css?family=Inter&display=swap');
-@import url('https://fonts.googleapis.com/css?family=Lato&display=swap');
-table, 
-table td {
-	border: 1px solid #cccccc
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap');
+
+/* =========================
+   GLOBAL STYLING
+   ========================= */
+
+:root {
+    --background: #f1f5f9;
+    --surface: #ffffff;
+    --text: #273149;
+    --muted: #64748b;
+    --accent: #7c6bc9;
+    --accent-light: #eeeafd;
+    --border: #e2e8f0;
 }
-td {
-	height:80px;
-	width:320px;
-	text-align:center;
-	vertical-align:middle;
-	font-size:36px;
-	font-family: 'Lato', sans-serif;
+
+* {
+    box-sizing: border-box;
 }
 
 body {
-	font-family: 'Poppins', sans-serif;
-	background-color: #e2e8f0;
-	color: #343434;
+    margin: 0;
+    padding: 24px;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(
+        135deg,
+        #f8faff 0%,
+        #e9e8f8 100%
+    );
+    background-attachment: fixed;
+    color: var(--text);
+    line-height: 1.7;
+    min-height: 100vh;
 }
+
+/* =========================
+   TYPOGRAPHY
+   ========================= */
+
+h1, h2, h3 {
+    font-family: 'Inter', sans-serif;
+    color: var(--text);
+    line-height: 1.3;
+}
+
 h1 {
-	
-}
-CBC3E3
-.secondary-color {
-color:#44403c; 	
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    font-weight: 800;
+    margin-bottom: 24px;
 }
 
-.accent-color {
-color:#71797E;	
+h2 {
+    font-size: 1.6rem;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border);
 }
 
-.name {
-	position: fixed;
-	top: 7.5%;
-	left: 50%;
-	transform: translate(-50%, -50%);
-	font-size: 80px;
-	font-family: 'Inter', sans-serif;
+h3 {
+    font-size: 1.2rem;
+    margin-top: 32px;
+    margin-bottom: 12px;
 }
 
 p {
-	
+    font-size: 1rem;
+    color: #475569;
+    margin-bottom: 18px;
 }
+
+/* =========================
+   COLORS
+   ========================= */
+
+.secondary-color {
+    color: var(--muted);
+}
+
+.accent-color {
+    color: var(--accent);
+}
+
+/* =========================
+   NAVIGATION BAR
+   ========================= */
+
+table.accent-color {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 40px auto;
+
+    table-layout: fixed;
+    border-collapse: separate;
+    border-spacing: 0;
+
+    background-color: var(--text);
+    border-radius: 14px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+table td {
+    border: none;
+    text-align: center;
+    padding: 0;
+    font-size: 1rem;
+    font-family: 'Inter', sans-serif;
+}
+
+table td a {
+    display: block;
+    padding: 18px 10px;
+
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+
+    transition: background-color 0.2s ease;
+}
+
+table td a:hover {
+    background-color: var(--accent);
+}
+
+table td a:focus-visible {
+    outline: 3px solid #d8cfff;
+    outline-offset: -3px;
+}
+
+/* =========================
+   HOME PAGE NAME
+   ========================= */
+
+.name {
+    position: relative;
+    margin: 60px auto 30px auto;
+
+    text-align: center;
+    font-size: clamp(2.5rem, 7vw, 5rem);
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    letter-spacing: -2px;
+    color: var(--text);
+}
+
+/* =========================
+   GENERAL PAGE CONTENT
+   ========================= */
+
+body > div:not(.project_links) > h1,
+body > div:not(.project_links) > p {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* =========================
+   PROJECTS SECTION
+   ========================= */
 
 .project_links {
-	display: block;
-	margin-bottom:30px;
+    max-width: 1000px;
+    margin: 0 auto 50px auto;
+
+    padding: 36px;
+    background-color: var(--surface);
+
+    border: 1px solid var(--border);
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(39, 49, 73, 0.07);
 }
 
-.project{
-	display: block;
-	margin-bottom: 30px;
+.project_links h3 {
+    border-left: 4px solid var(--accent);
+    padding-left: 14px;
 }
 
-.project a:last-of-type {
-	margin-bottom:0;
+.project_links p {
+    max-width: 850px;
+}
+
+/* Project and GitHub links */
+
+a.project {
+    display: inline-block;
+    margin: 8px 0 20px 0;
+    padding: 10px 18px;
+
+    background-color: var(--accent-light);
+    color: #6653ad;
+
+    border: 1px solid #ddd5fb;
+    border-radius: 10px;
+
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+a.project:hover {
+    background-color: #ddd5fb;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(124, 107, 201, 0.12);
+}
+
+a.project:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+/* =========================
+   GENERAL LINKS
+   ========================= */
+
+a {
+    color: var(--accent);
+}
+
+a:hover {
+    color: #5b4aa3;
+}
+
+/* Keep navigation links white */
+
+table td a,
+table td a:hover {
+    color: white;
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+   ========================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 12px;
+    }
+
+    table.accent-color {
+        margin-bottom: 24px;
+        border-radius: 10px;
+    }
+
+    table td {
+        font-size: 0.75rem;
+    }
+
+    table td a {
+        padding: 14px 4px;
+    }
+
+    .project_links {
+        padding: 22px 18px;
+        border-radius: 14px;
+    }
+
+    h1 {
+        font-size: 1.9rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    h3 {
+        font-size: 1.1rem;
+    }
+
+    p {
+        font-size: 0.95rem;
+    }
+
+    .name {
+        margin-top: 30px;
+        letter-spacing: -1px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    a.project,
+    table td a {
+        transition: none;
+    }
+
+    a.project:hover {
+        transform: none;
+    }
 }

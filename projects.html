@@ -1,38 +1,174 @@
+
 <!--CUSTOMARY TAGS-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<title>Projects</title>
-	<meta name="viewport" content="width=device-width,initial-scale=1"> <!--METADATA-->
-	<link rel="stylesheet" href="stylesheet.css">
-  <style> /*For future CSS work!*/
-
-  </style>
+    <title>Projects</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="stylesheet.css">
+    <style>
+        /* For future CSS work! */
+    </style>
 </head>
 
 <body>
-<div class="">
-	<table class="accent-color"> <!--For the menu at the top-->
-	  <tr class="accent-color">
-		<td><a href="index.html">Home</a></td>
-		<td><a href="projects.html">Projects</td>
-		<td><a href="about-me.html">About</a></td>
-		<td><a href="contact-info.html">Contact Info</a></td>
-		</tr>
-		</table>
+    <div>
+        <table class="accent-color">
+            <!-- Menu at the top -->
+            <tr class="accent-color">
+                <td><a href="Home Page.html">Home</a></td>
+                <td><a href="Projects.html">Projects</a></td>
+                <td><a href="About Me.html">About</a></td>
+                <td><a href="Contact Info.html">Contact Info</a></td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="project_links">
+        <h1>My Projects</h1>
+
+        <p>
+            Welcome to my projects page! Here you'll find
+            some of the applications, research, and data
+            analysis projects I've worked on.
+        </p>
+
+        <a href="https://github.com/gabetedja" class="project">
+            Check out my GitHub here!
+        </a>
+
+        <h2>Featured Projects</h2>
+
+        <h3>LLM Activation Steering Research (UCSD Capstone)</h3>
+        <p>
+            A collaborative machine learning research project
+            exploring how concepts such as pain are represented
+            in large language models. Used Python, PyTorch,
+            Hugging Face Transformers, and PCA to analyze
+            activations from Qwen language models.
+            Achieved approximately 0.916 ROC-AUC when
+            distinguishing pain-related representations from
+            control representations, and explored how activation
+            steering affects model responses.
+        </p>
+        <p>
+            <strong>Technologies:</strong>
+            Python, PyTorch, Transformers, PCA
+        </p>
+        <a href="https://github.com/Azi23333/DSC180A-Pain-Axis-Reproduction"
+           class="project">
+            View Capstone Team Repository
+        </a>
+
 		
-</div>
+        <h3>Airbnb Revenue Prediction</h3>
+        <p>
+            A machine learning project predicting annual revenue
+            from Airbnb listing characteristics. Processed over
+            226,000 listings across four geographic regions,
+            engineered predictive features, and evaluated
+            regression models using scikit-learn.
+            Achieved an R-squared score of approximately 0.665
+            using histogram-based gradient boosting.
+            Also developed a Flask application for generating
+            revenue estimates from listing information.
+        </p>
+        <p>
+            <strong>Technologies:</strong>
+            Python, pandas, scikit-learn, Flask
+        </p>
+		<a href="https://github.com/gabetedja/dsc148-project" class="project">
+			View Airbnb Project
+		</a>
 
-<div class="project_links">
-	<a href="https://github.com/gabetedja" class="project">Check out my GitHub here!</a>
-	<a href="https://gabetedja.github.io/analysis-of-league-of-legends-top-vs-bot/" class="project">Analysis of League of Legends: Top vs Bot</a>
-	<p>Data analysis project determining which lane is more worthwhile to invest resources into in League of Legends</p>
+		
+        <h3>JobTracker (In Development)</h3>
+        <p>
+            A Python command-line application for tracking
+            job applications and their statuses. Supports
+            adding, displaying, searching, updating, and
+            deleting applications. Uses UUIDs to uniquely
+            identify records, JSON for persistent storage,
+            and automated assertions to verify functionality.
+        </p>
+        <p>
+            <strong>Technologies:</strong>
+            Python, JSON, UUID
+        </p>
+		<a href="https://github.com/gabetedja/JobTracker" class="project">
+			View JobTracker (WIP)
+		</a>
 
-	<a href="https://github.com/gabetedja/FlaskTaskManager" class="project">Flask Task Manager</a>
-	<p>Basic task manager web app made using Flask and Python. Demonstrates working knowledge of Flask and list data structures.</p>
+		
+        <h3>Gym Tracker Data Analysis</h3>
+        <p>
+            Analyzed more than 5,000 rows of personal workout
+            data across 190 training sessions and 35 exercises.
+            Used pandas to clean the data, calculate training
+            volume and estimated strength metrics, and
+            visualize long-term workout progression.
+        </p>
+        <p>
+            <strong>Technologies:</strong>
+            Python, pandas, Matplotlib
+        </p>
+		<a href="https://github.com/gabetedja/gymtracker" class="project">
+			View GymTracker
+		</a>
 
-	<a href="https://github.com/gabetedja/GPA-Calculator" class"project">GPA Calculator GUI</a>
-	<p>Basic GPA calculator app with a GUI made using C++, demonstrates working knowledge of object oriented programming</p>
-</div>
+        <h2>Other Projects</h2>
+
+		<h3>Analysis of League of Legends</h3>
+        
+        <p>
+            A data analysis project investigating how early
+            resource allocation toward different lanes relates
+            to match outcomes in professional League of Legends.
+            Used data cleaning, statistical analysis, and
+            machine learning techniques.
+        </p>
+		<a href="https://gabetedja.github.io/analysis-of-league-of-legends-top-vs-bot/"
+           class="project">
+            Analysis of League of Legends: Top vs Bot
+        </a>
+
+		
+        <h3>Pokemon Team Recommender</h3>
+        <p>
+            A rule-based Pokemon team recommendation project
+            using competitive usage statistics from Smogon.
+            Analyzed Pokemon roles, type coverage, team
+            diversity, and synergy to recommend potential
+            teammates.
+        </p>
+		<a href="https://github.com/gabetedja/PokemonTeamRecommender" class="project">
+			View Team Recommender
+		</a>
+
+		<h3>Flask Task Manager</h3> 
+        <p>
+            A basic task management web application built
+            using Python and Flask. Demonstrates working
+            knowledge of Flask, Python lists, and simple
+            web application design.
+        </p>
+		<a href="https://github.com/gabetedja/FlaskTaskManager"
+           class="project">
+            View Task Manager here
+        </a>
+
+        <h3>GPA Calculator with GUI</h3>
+        <p>
+            A desktop GPA calculator with a graphical user
+            interface built using C++. Demonstrates
+            object-oriented programming concepts such as
+            inheritance and encapsulation.
+        </p>
+		<a href="https://github.com/gabetedja/GPA-Calculator"
+           class="project">
+            GPA Calculator GUI
+        </a>
+
+    </div>
 </body>
 </html>
